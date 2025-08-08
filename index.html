@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bauhaven Presentation Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="header__title">Bauhaven Tasks/Project Presentation Platform</h1>
+        <form id="add-student-form" class="add-student-form">
+            <div class="form-field">
+                <input type="text" id="student-name" placeholder="Student Name" required>
+            </div>
+            <div class="form-field">
+                <select id="student-year" required>
+                    <option value="" disabled selected>Year</option>
+                    <option value="Year 1">Year 1</option>
+                    <option value="Year 2">Year 2</option>
+                    <option value="Year 3">Year 3</option>
+                </select>
+            </div>
+            <div class="form-field">
+                <input type="text" id="project-title" placeholder="Project Title" required>
+            </div>
+            <div class="form-field">
+                <select id="student-level" required>
+                    <option value="" disabled selected>Level</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+            </div>
+            <button type="submit" class="button button--primary">
+                <i class="uil uil-plus-circle"></i> Add Student
+            </button>
+        </form>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar sidebar--left">
+            <div class="sidebar__header">
+                <h2>Students to Present</h2>
+                <div class="sidebar__buttons">
+                    <button id="randomize-btn" class="button button--accent">
+                        <i class="uil uil-dice-five"></i>Next
+                    </button>
+                    <button id="clear-pending-btn" class="button button--danger">
+                        <i class="uil uil-trash-alt"></i> Clear
+                    </button>
+                </div>
+            </div>
+            <div id="pending-students-list" class="sidebar__list">
+                </div>
+        </aside>
+
+        <section class="middle-bar">
+            <h2>Currently Presenting</h2>
+            <div id="currently-presenting-card" class="presenting-card">
+                <p class="presenting-card__message">No student is currently presenting.</p>
+            </div>
+        </section>
+
+        <aside class="sidebar sidebar--right">
+            <div class="sidebar__header">
+                <h2>Presented Students</h2>
+                <div class="sidebar__buttons">
+                    <button id="clear-presented-btn" class="button button--danger">
+                        <i class="uil uil-trash-alt"></i> Clear
+                    </button>
+                </div>
+            </div>
+            <div id="presented-students-list" class="sidebar__list">
+                </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
